@@ -62,7 +62,9 @@
         }
 
         .gif-travolta {
-            max-width: 100%;
+            display: block;
+            width: 100%;
+            max-width: 480px;
             height: auto;
             border-radius: var(--radius-md);
             margin: 0 auto 1.5rem auto;
@@ -84,7 +86,11 @@
             <h1 class="title-404">404</h1>
             <p class="subtitle-404">Oups ! Il semblerait que vous soyez perdu...</p>
             
-            <img src="/assets/img/travolta.gif" alt="John Travolta perdu" class="gif-travolta">
+            <video class="gif-travolta" autoplay loop muted playsinline preload="auto"
+                   width="480" height="204" poster="/assets/img/travolta-poster.jpg"
+                   aria-label="John Travolta perdu, qui regarde autour de lui">
+                <source src="/assets/img/travolta.mp4" type="video/mp4">
+            </video>
             
             <p class="text-404">Le lien que vous avez suivi est peut-être erroné, ou la page a été déplacée.</p>
             
