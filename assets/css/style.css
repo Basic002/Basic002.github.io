@@ -31,9 +31,6 @@
   --footer-text: #ffffff;
   --footer-muted: #cbd5e1;
 
-  --badge-bg: #eff6ff;
-  --badge-text: #2563eb;
-
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
@@ -63,9 +60,6 @@
   --footer-bg: #0b1120;
   --footer-text: #f8fafc;
   --footer-muted: #94a3b8;
-
-  --badge-bg: #1e3a5f;
-  --badge-text: #93c5fd;
 }
 
 /* --------------------------------------------------------------------------
@@ -445,7 +439,6 @@ button:focus-visible {
   transform: scale(1.04);
 }
 
-.card-image.full-view img,
 .card-image.contain-view img {
   object-fit: contain;
   background-color: var(--bg-alt);
@@ -485,17 +478,6 @@ button:focus-visible {
   align-self: flex-start;
 }
 
-.group-badge {
-  display: inline-block;
-  background-color: var(--badge-bg);
-  color: var(--badge-text);
-  font-size: 0.75rem;
-  padding: 3px 10px;
-  border-radius: 12px;
-  margin-bottom: 0.5rem;
-  font-weight: 600;
-  width: fit-content;
-}
 
 /* --------------------------------------------------------------------------
    8. SKILLS SECTION
