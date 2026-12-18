@@ -112,6 +112,27 @@ img {
   display: block;
 }
 
+/* Texte lu par les lecteurs d'écran, masqué visuellement */
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* Contour visible pour la navigation au clavier */
+a:focus-visible,
+button:focus-visible {
+  outline: 3px solid var(--primary);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
 /* --------------------------------------------------------------------------
    3. NAVBAR
    -------------------------------------------------------------------------- */
@@ -461,6 +482,7 @@ img {
 
 .card-content .btn-small {
   margin-top: auto;
+  align-self: flex-start;
 }
 
 .group-badge {
