@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="Schéma et terminal du proxy HTTP/TCP en Go">
+<title>Schéma et terminal du proxy HTTP/TCP en Go</title>
+
+<defs>
+  <marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+    <path d="M0 0 L10 5 L0 10 z" fill="#00add8"/>
+  </marker>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0b1220"/><stop offset="1" stop-color="#0a2233"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="400" fill="url(#bg)"/>
+<rect x="110" y="40" width="150" height="70" rx="12" fill="#111a2e" stroke="#334155" stroke-width="2"/><text x="185" y="72" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Client</text><text x="185" y="94" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#94a3b8">navigateur</text>
+<rect x="325" y="40" width="150" height="70" rx="12" fill="#06283a" stroke="#00add8" stroke-width="2"/><text x="400" y="72" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Proxy Go</text><text x="400" y="94" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#00add8">:8080</text>
+<rect x="540" y="40" width="150" height="70" rx="12" fill="#111a2e" stroke="#334155" stroke-width="2"/><text x="615" y="72" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" fill="#f8fafc">Serveur</text><text x="615" y="94" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="13" fill="#94a3b8">HTTP / HTTPS</text>
+<line x1="262" y1="75" x2="323" y2="75" stroke="#00add8" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/><text x="292.5" y="65" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="12" fill="#94a3b8">TCP</text>
+<line x1="477" y1="75" x2="538" y2="75" stroke="#00add8" stroke-width="2" marker-end="url(#a)" marker-start="url(#a)"/><text x="507.5" y="65" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="12" fill="#94a3b8">tunnel</text>
+<rect x="110" y="140" width="580" height="200" rx="12" fill="#020617" stroke="#1e293b" stroke-width="2"/>
+<circle cx="132" cy="160" r="5" fill="#ef4444"/><circle cx="150" cy="160" r="5" fill="#f59e0b"/><circle cx="168" cy="160" r="5" fill="#22c55e"/>
+<text x="400" y="164" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="12" fill="#64748b">mon-proxy-go</text>
+<text x="132" y="198" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#00add8">$ </tspan><tspan fill="#e2e8f0">go run ./cmd/proxy</tspan></text>
+<text x="132" y="224" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#cbd5e1">Proxy en écoute sur le port :8080 ...</tspan></text>
+<text x="132" y="250" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#00add8">-&gt; </tspan><tspan fill="#e2e8f0">GET http://example.com/ HTTP/1.1</tspan></text>
+<text x="132" y="276" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#00add8">-&gt; </tspan><tspan fill="#e2e8f0">CONNECT github.com:443 HTTP/1.1</tspan></text>
+<text x="132" y="302" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#00add8">-&gt; </tspan><tspan fill="#e2e8f0">CONNECT fonts.googleapis.com:443 HTTP/1.1</tspan></text>
+<text x="132" y="328" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="15" xml:space="preserve"><tspan fill="#00add8">█</tspan></text>
+<text x="400.0" y="376" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#94a3b8">Go · net.Listen · goroutines · tunnel CONNECT</text>
+
+</svg>

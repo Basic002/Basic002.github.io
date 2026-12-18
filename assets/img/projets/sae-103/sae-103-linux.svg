@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="Terminal des scripts Bash de la SAÉ 1.03">
+<title>Terminal des scripts Bash de la SAÉ 1.03</title>
+
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#1e293b"/><stop offset="1" stop-color="#2c3e50"/>
+  </linearGradient>
+</defs>
+<rect width="800" height="400" fill="url(#bg)"/>
+<rect x="90" y="28" width="620" height="330" rx="12" fill="#0f172a" stroke="#334155" stroke-width="2"/>
+<path d="M90 40 a12 12 0 0 1 12 -12 h596 a12 12 0 0 1 12 12 v18 h-620 z" fill="#1e293b"/>
+<circle cx="112" cy="43" r="5" fill="#ef4444"/><circle cx="130" cy="43" r="5" fill="#f59e0b"/><circle cx="148" cy="43" r="5" fill="#22c55e"/>
+<text x="400" y="47" text-anchor="middle" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="12" fill="#94a3b8">bash — analyzer.sh</text>
+<text x="110" y="88" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#4ade80">etudiant@linux</tspan><tspan fill="#e2e8f0">:</tspan><tspan fill="#60a5fa">~/sae-103</tspan><tspan fill="#e2e8f0">$ </tspan><tspan fill="#e2e8f0">./monitor.sh</tspan></text>
+<text x="110" y="114" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#94a3b8">Le fichier connexion.log est déjà existant.</tspan></text>
+<text x="110" y="140" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#4ade80">etudiant@linux</tspan><tspan fill="#e2e8f0">:</tspan><tspan fill="#60a5fa">~/sae-103</tspan><tspan fill="#e2e8f0">$ </tspan><tspan fill="#e2e8f0">./analyzer.sh etudiant 18-12-26</tspan></text>
+<text x="110" y="166" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e2e8f0">Choisissez une statistique :</tspan></text>
+<text x="110" y="192" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e2e8f0">1. Nombre de connexions dans la journée de l'utilisateur.</tspan></text>
+<text x="110" y="218" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e2e8f0">2. Nombre de différentes machines utilisées par l'utilisateur.</tspan></text>
+<text x="110" y="244" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e2e8f0">3. Nombre d'adresses IP différentes utilisées.</tspan></text>
+<text x="110" y="270" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e2e8f0">4. Quitter le script</tspan></text>
+<text x="110" y="296" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#e2e8f0">Faites votre choix [1-4]: </tspan><tspan fill="#facc15">2</tspan></text>
+<text x="110" y="322" font-family="Consolas, 'Cascadia Mono', 'DejaVu Sans Mono', monospace" font-size="14" xml:space="preserve"><tspan fill="#94a3b8">Le nombre de machines utilisées est de </tspan><tspan fill="#facc15">3</tspan><tspan fill="#94a3b8">.</tspan></text>
+<text x="400.0" y="384" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14" fill="#cbd5e1">Bash · grep · awk · journal de connexions</text>
+
+</svg>

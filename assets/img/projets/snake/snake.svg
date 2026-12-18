@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 400" width="800" height="400" role="img" aria-label="Capture stylisée du jeu Snake en Python">
+<title>Capture stylisée du jeu Snake en Python</title>
+
+<rect width="800" height="400" fill="#3299d5"/>
+<rect width="800" height="30" fill="#f3f3f3"/>
+<line x1="0" y1="30" x2="800" y2="30" stroke="#d0d0d0"/>
+<text x="400.0" y="20" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13" fill="#333">Jeu Snake par Enzo GIORDANI</text>
+<g stroke="#555" stroke-width="1.2" fill="none">
+  <line x1="694" y1="15" x2="704" y2="15"/>
+  <rect x="726" y="10" width="10" height="10"/>
+  <path d="M758 10 l10 10 M768 10 l-10 10"/>
+</g>
+<text x="110" y="78" font-family="'Comic Sans MS', 'Comic Neue', cursive" font-size="34" fill="#ffff66">Score: 20</text>
+<polyline points="250,240 450,240 450,160 570,160" fill="none" stroke="#000" stroke-width="20" stroke-linecap="square" stroke-linejoin="miter"/>
+<rect x="640" y="150" width="20" height="20" fill="#00ff00"/>
+<text x="400.0" y="372" text-anchor="middle" font-family="'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="15" fill="#e8f4fb" opacity="0.9">Python · Pygame · vitesse progressive</text>
+
+</svg>
