@@ -75,7 +75,17 @@
   margin: 0;
   padding: 0;
   box-sizing: border-box;
+}
+
+html {
   scroll-behavior: smooth;
+}
+
+/* Décale les ancres sous la barre de navigation fixe */
+section[id],
+header[id],
+footer[id] {
+  scroll-margin-top: 80px;
 }
 
 body {
@@ -293,9 +303,18 @@ img {
   font-weight: 600;
   font-size: 0.95rem;
   transition: all 0.2s ease;
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
   cursor: pointer;
   text-align: center;
+}
+
+.btn svg {
+  width: 20px;
+  height: 20px;
+  flex-shrink: 0;
 }
 
 .btn:hover {
@@ -586,6 +605,14 @@ footer p {
   margin-bottom: 0.5rem;
 }
 
+.gradient-text {
+  background: linear-gradient(135deg, var(--primary) 0%, #7c3aed 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: var(--primary);
+}
+
 .project-meta {
   color: var(--primary);
   font-weight: 600;
@@ -762,8 +789,8 @@ footer p {
   }
 
   .nav-links {
-    position: fixed;
-    top: 65px;
+    position: absolute;
+    top: 100%;
     left: 0;
     right: 0;
     background: var(--bg-card);
@@ -814,5 +841,22 @@ footer p {
   .mobile-screenshot {
     width: 75%;
     max-width: 240px;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   12. REDUCED MOTION
+   -------------------------------------------------------------------------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
   }
 }
