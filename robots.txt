@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://basic002.github.io/sitemap.xml

@@ -53,28 +53,36 @@
     const navLinks = document.querySelector('.nav-links');
 
     if (mobileBtn && navLinks) {
+      // Ouvre ou ferme le menu et tient à jour le bouton pour les lecteurs d'écran
+      const setMenu = (open) => {
+        navLinks.classList.toggle('active', open);
+        mobileBtn.classList.toggle('active', open);
+        mobileBtn.setAttribute('aria-expanded', open ? 'true' : 'false');
+        mobileBtn.setAttribute('aria-label', open ? 'Fermer le menu' : 'Ouvrir le menu');
+      };
+
       mobileBtn.addEventListener('click', (e) => {
         e.stopPropagation();
-        const isOpen = navLinks.classList.toggle('active');
-        mobileBtn.classList.toggle('active');
-        mobileBtn.setAttribute('aria-expanded', isOpen ? 'true' : 'false');
+        setMenu(!navLinks.classList.contains('active'));
       });
 
-      // Close menu when clicking on a link
+      // Ferme le menu au clic sur un lien
       navLinks.querySelectorAll('a').forEach((link) => {
-        link.addEventListener('click', () => {
-          navLinks.classList.remove('active');
-          mobileBtn.classList.remove('active');
-          mobileBtn.setAttribute('aria-expanded', 'false');
-        });
+        link.addEventListener('click', () => setMenu(false));
       });
 
-      // Close menu when clicking outside
+      // Ferme le menu au clic en dehors
       document.addEventListener('click', (e) => {
         if (!navLinks.contains(e.target) && !mobileBtn.contains(e.target)) {
-          navLinks.classList.remove('active');
-          mobileBtn.classList.remove('active');
-          mobileBtn.setAttribute('aria-expanded', 'false');
+          setMenu(false);
+        }
+      });
+
+      // Ferme le menu avec la touche Échap et rend le focus au bouton
+      document.addEventListener('keydown', (e) => {
+        if (e.key === 'Escape' && navLinks.classList.contains('active')) {
+          setMenu(false);
+          mobileBtn.focus();
         }
       });
     }

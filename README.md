@@ -11,6 +11,7 @@ Je recherche un stage de 16 semaines, du 22 février au 11 juin 2027.
 * **HTML5** : structure sémantique et accessible
 * **CSS3** : design responsive (Flexbox, Grid), mode clair et mode sombre
 * **JavaScript** (sans framework) : thème, menu mobile, navigation
+* **Police Poppins et Prism** hébergées dans le site : aucun appel à un service tiers
 * **Hébergement** : GitHub Pages
 
 ## ✨ Fonctionnalités
@@ -29,9 +30,12 @@ index.html              Page d'accueil
 pages/projet-mobile.html  Fiche détaillée du projet Ma Carte Pro
 mentions-legales.html   Mentions légales
 404.html                Page d'erreur
+robots.txt, sitemap.xml Référencement
 assets/css/style.css    Styles
 assets/js/main.js       Scripts
 assets/img/             Images des projets
+assets/fonts/           Police Poppins (licence SIL OFL)
+assets/vendor/prism/    Coloration du code (Prism 1.30.0)
 assets/docs/            CV au format PDF
 ```
 

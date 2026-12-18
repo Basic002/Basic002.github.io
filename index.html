@@ -30,15 +30,10 @@
     />
 
     <!-- Stylesheet -->
+    <link rel="preload" href="assets/fonts/poppins-400.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" href="assets/fonts/poppins-600.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="assets/css/style.css" />
 
-    <!-- Google Fonts: Poppins -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap"
-      rel="stylesheet"
-    />
 
     <!-- Anti-FOUC Theme Script: Light Mode by default -->
     <script>
@@ -187,8 +182,9 @@
             <div class="card-image">
               <img
                 src="assets/img/projets/discover/discover.png"
+                width="1024" height="470"
                 alt="Application Discover : carte de France des concerts"
-                loading="lazy"
+                fetchpriority="high"
               />
             </div>
             <div class="card-content">
@@ -207,12 +203,20 @@
                 temps réel, carte Leaflet avec regroupement des marqueurs et
                 gestion des favoris connectée à MongoDB Atlas.
               </p>
-              <a
-                href="https://basic002.github.io/discover/"
-                target="_blank" rel="noopener noreferrer"
-                class="btn-small"
-                >Voir le site<span class="sr-only"> de DISCOVER, nouvel onglet</span> <span aria-hidden="true">→</span></a
-              >
+              <div class="card-links">
+                <a
+                  href="https://basic002.github.io/discover/"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir le site<span class="sr-only"> de DISCOVER, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+                <a
+                  href="https://github.com/Basic002/discover"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir le code<span class="sr-only"> de DISCOVER sur GitHub, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+              </div>
             </div>
           </article>
 
@@ -221,6 +225,7 @@
             <div class="card-image contain-view">
               <img
                 src="assets/img/projets/mobile/icon.png"
+                width="400" height="400"
                 alt="Icône de l'application Ma Carte Pro"
                 loading="lazy"
               />
@@ -236,9 +241,19 @@
                 Application mobile qui génère une carte de visite virtuelle
                 (vCard) partageable par QR Code.
               </p>
-              <a href="pages/projet-mobile.html" class="btn-small"
-                >En savoir plus<span class="sr-only"> sur Ma Carte Pro</span> <span aria-hidden="true">→</span></a
-              >
+              <div class="card-links">
+                <a
+                  href="pages/projet-mobile.html"
+                  class="btn-small"
+                  >En savoir plus<span class="sr-only"> sur Ma Carte Pro</span> <span aria-hidden="true">→</span></a
+                >
+                <a
+                  href="https://github.com/Basic002/ma-carte-pro"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir le code<span class="sr-only"> de Ma Carte Pro sur GitHub, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+              </div>
             </div>
           </article>
 
@@ -247,6 +262,7 @@
             <div class="card-image">
               <img
                 src="assets/img/projets/meteo/meteo.jpg"
+                width="1200" height="800"
                 alt="Application Météo Direct affichant la météo de Paris"
                 loading="lazy"
               />
@@ -262,12 +278,20 @@
                 Interface météo connectée à l'API OpenWeatherMap : conditions en
                 temps réel grâce à des requêtes asynchrones.
               </p>
-              <a
-                href="https://basic002.github.io/meteo/"
-                target="_blank" rel="noopener noreferrer"
-                class="btn-small"
-                >Voir la démo<span class="sr-only"> de Météo Direct, nouvel onglet</span> <span aria-hidden="true">→</span></a
-              >
+              <div class="card-links">
+                <a
+                  href="https://basic002.github.io/meteo/"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir la démo<span class="sr-only"> de Météo Direct, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+                <a
+                  href="https://github.com/Basic002/meteo"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir le code<span class="sr-only"> de Météo Direct sur GitHub, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+              </div>
             </div>
           </article>
 
@@ -276,6 +300,7 @@
             <div class="card-image">
               <img
                 src="assets/img/projets/proxy-go/proxy-go.svg"
+                width="800" height="400"
                 alt="Schéma client, proxy Go et serveur, avec les journaux du proxy dans un terminal"
                 loading="lazy"
               />
@@ -292,12 +317,14 @@
                 Proxy réseau concurrent développé de zéro : serveur TCP, gestion
                 des requêtes HTTP brutes et tunnel HTTPS bidirectionnel.
               </p>
-              <a
-                href="https://github.com/Basic002/mon-proxy-go"
-                target="_blank" rel="noopener noreferrer"
-                class="btn-small"
-                >Voir le code<span class="sr-only"> du proxy HTTP/TCP sur GitHub, nouvel onglet</span> <span aria-hidden="true">→</span></a
-              >
+              <div class="card-links">
+                <a
+                  href="https://github.com/Basic002/mon-proxy-go"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir le code<span class="sr-only"> du proxy HTTP/TCP sur GitHub, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+              </div>
             </div>
           </article>
 
@@ -306,6 +333,7 @@
             <div class="card-image">
               <img
                 src="assets/img/projets/type-test/type-test.png"
+                width="1900" height="850"
                 alt="Application Speed Typing Test"
                 loading="lazy"
               />
@@ -322,12 +350,20 @@
                 vocabulaire et manipulation du DOM en temps réel pour évaluer la
                 précision.
               </p>
-              <a
-                href="https://basic002.github.io/type-test/"
-                target="_blank" rel="noopener noreferrer"
-                class="btn-small"
-                >Voir le site<span class="sr-only"> du Speed Typing Test, nouvel onglet</span> <span aria-hidden="true">→</span></a
-              >
+              <div class="card-links">
+                <a
+                  href="https://basic002.github.io/type-test/"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir le site<span class="sr-only"> du Speed Typing Test, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+                <a
+                  href="https://github.com/Basic002/type-test"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir le code<span class="sr-only"> du Speed Typing Test sur GitHub, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+              </div>
             </div>
           </article>
 
@@ -336,6 +372,7 @@
             <div class="card-image">
               <img
                 src="assets/img/projets/snake/snake.svg"
+                width="800" height="400"
                 alt="Jeu Snake en Python : serpent noir, pomme verte et score sur fond bleu"
                 loading="lazy"
               />
@@ -350,12 +387,14 @@
                 Le célèbre jeu du serpent recréé de zéro : collisions, score
                 dynamique et vitesse progressive.
               </p>
-              <a
-                href="https://github.com/Basic002/jeu-snake-python"
-                target="_blank" rel="noopener noreferrer"
-                class="btn-small"
-                >Voir le code<span class="sr-only"> du jeu Snake sur GitHub, nouvel onglet</span> <span aria-hidden="true">→</span></a
-              >
+              <div class="card-links">
+                <a
+                  href="https://github.com/Basic002/jeu-snake-python"
+                  target="_blank" rel="noopener noreferrer"
+                  class="btn-small"
+                  >Voir le code<span class="sr-only"> du jeu Snake sur GitHub, nouvel onglet</span> <span aria-hidden="true">→</span></a
+                >
+              </div>
             </div>
           </article>
         </div>

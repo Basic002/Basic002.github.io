@@ -4,6 +4,54 @@
    ========================================================================== */
 
 /* --------------------------------------------------------------------------
+   0. POLICE POPPINS (hébergée dans le site, licence SIL OFL : assets/fonts/OFL.txt)
+   -------------------------------------------------------------------------- */
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url('../fonts/poppins-400.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url('../fonts/poppins-500.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url('../fonts/poppins-600.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url('../fonts/poppins-700.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: 'Poppins';
+  font-style: normal;
+  font-weight: 800;
+  font-display: swap;
+  src: url('../fonts/poppins-800.woff2') format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+/* --------------------------------------------------------------------------
    1. VARIABLES & PALETTES
    -------------------------------------------------------------------------- */
 :root {
@@ -465,13 +513,6 @@ button:focus-visible {
   margin-bottom: 0.5rem;
 }
 
-.tech-stack {
-  color: var(--primary);
-  font-size: 0.88rem;
-  font-weight: 600;
-  margin-bottom: 1rem;
-}
-
 .card-content p {
   color: var(--text-muted);
   font-size: 0.95rem;
@@ -482,6 +523,18 @@ button:focus-visible {
 .card-content .btn-small {
   margin-top: auto;
   align-self: flex-start;
+}
+
+/* Groupe de liens en bas de carte (démo, code) */
+.card-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.5rem;
+  margin-top: auto;
+}
+
+.card-links .btn-small {
+  margin-top: 0;
 }
 
 
@@ -583,13 +636,19 @@ footer p {
   font-size: 0.85rem;
   color: var(--footer-muted);
   margin-top: 2rem;
-  opacity: 0.75;
 }
 
+/* Lien clair et assez grand pour le doigt : le pied de page est sombre dans les deux thèmes */
 .copyright a {
-  color: var(--primary);
-  margin-left: 10px;
+  display: inline-block;
+  padding: 0.6rem 0.5rem;
+  color: #bfdbfe;
   text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+.copyright a:hover {
+  color: #ffffff;
 }
 
 /* --------------------------------------------------------------------------
@@ -651,8 +710,20 @@ footer p {
 .project-buttons {
   margin-top: 1.5rem;
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   gap: 1rem;
+}
+
+/* Sur mobile, les boutons s'empilent sur toute la largeur */
+@media (max-width: 600px) {
+  .project-buttons {
+    flex-direction: column;
+    align-items: stretch;
+    max-width: 360px;
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
 
 .detail-container {
