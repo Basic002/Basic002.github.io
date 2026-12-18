@@ -85,5 +85,69 @@
     yearElements.forEach((el) => {
       el.textContent = currentYear;
     });
+
+    // 4. Surligne dans le menu la section en cours de lecture
+    const sectionLinks = new Map();
+    document.querySelectorAll('.nav-links a[href^="#"]').forEach((link) => {
+      const section = document.querySelector(link.getAttribute('href'));
+      if (section) sectionLinks.set(section, link);
+    });
+
+    if (sectionLinks.size) {
+      const setActive = (activeLink) => {
+        sectionLinks.forEach((link) => {
+          const isActive = link === activeLink;
+          link.classList.toggle('active', isActive);
+          if (isActive) {
+            link.setAttribute('aria-current', 'location');
+          } else {
+            link.removeAttribute('aria-current');
+          }
+        });
+      };
+
+      const sections = [...sectionLinks.keys()];
+      const navbar = document.querySelector('.navbar');
+      let ticking = false;
+
+      const update = () => {
+        ticking = false;
+        // Ligne de lecture : juste sous la barre de navigation
+        const line = (navbar ? navbar.offsetHeight : 0) + 40;
+        // En bas de page, la dernière section (contact) est forcément celle lue
+        const atBottom =
+          window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 4;
+        // Sinon : la dernière section dont le haut a passé la ligne de lecture
+        let current = sections[0];
+        sections.forEach((section) => {
+          if (section.getBoundingClientRect().top <= line) current = section;
+        });
+        if (atBottom) current = sections[sections.length - 1];
+        setActive(sectionLinks.get(current));
+      };
+
+      window.addEventListener(
+        'scroll',
+        () => {
+          if (!ticking) {
+            ticking = true;
+            window.requestAnimationFrame(update);
+          }
+        },
+        { passive: true }
+      );
+      window.addEventListener('resize', update);
+      update();
+    }
+
+    // 5. Bouton de retour en haut
+    const backToTop = document.querySelector('.back-to-top');
+    if (backToTop) {
+      const toggleBackToTop = () => {
+        backToTop.classList.toggle('visible', window.scrollY > 600);
+      };
+      window.addEventListener('scroll', toggleBackToTop, { passive: true });
+      toggleBackToTop();
+    }
   });
 })();

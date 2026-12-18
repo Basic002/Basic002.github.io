@@ -31,6 +31,9 @@
   --footer-text: #ffffff;
   --footer-muted: #cbd5e1;
 
+  --chip-bg: #eff6ff;
+  --chip-text: #1d4ed8;
+
   --radius-sm: 6px;
   --radius-md: 10px;
   --radius-lg: 14px;
@@ -60,6 +63,9 @@
   --footer-bg: #0b1120;
   --footer-text: #f8fafc;
   --footer-muted: #94a3b8;
+
+  --chip-bg: #1e3a5f;
+  --chip-text: #bfdbfe;
 }
 
 /* --------------------------------------------------------------------------
@@ -862,5 +868,411 @@ footer p {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   13. IDENTITÉ, ACCUEIL, PARCOURS, PASTILLES ET NAVIGATION
+   -------------------------------------------------------------------------- */
+
+/* Lien d'évitement pour la navigation au clavier */
+.skip-link {
+  position: absolute;
+  left: 1rem;
+  top: -100px;
+  z-index: 200;
+  background: var(--primary);
+  color: #ffffff;
+  padding: 0.6rem 1rem;
+  border-radius: var(--radius-sm);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  top: 1rem;
+}
+
+/* Logo */
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  color: var(--text-main);
+  font-size: 1.2rem;
+}
+
+.logo-mark {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  background: var(--primary);
+  color: #ffffff;
+  font-size: 0.95rem;
+  font-weight: 800;
+  letter-spacing: 0;
+}
+
+[data-theme="dark"] .logo-mark {
+  color: #0f172a;
+}
+
+/* Lien de la section en cours de lecture */
+.nav-links a {
+  position: relative;
+  padding: 0.25rem 0;
+}
+
+.nav-links a.active {
+  color: var(--primary);
+}
+
+.nav-links a.active::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -4px;
+  height: 2px;
+  border-radius: 2px;
+  background: var(--primary);
+}
+
+/* Accueil */
+.availability {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.4rem 0.95rem;
+  margin-bottom: 1.5rem;
+  border: 1px solid var(--border-color);
+  border-radius: 999px;
+  background: var(--bg-card);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.availability-dot {
+  width: 9px;
+  height: 9px;
+  border-radius: 50%;
+  background: #16a34a;
+  box-shadow: 0 0 0 4px rgba(22, 163, 74, 0.18);
+}
+
+.hero-role {
+  font-size: 1.35rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 1.25rem;
+  line-height: 1.45;
+}
+
+.btn-note {
+  font-weight: 400;
+  opacity: 0.8;
+}
+
+.hero-social {
+  display: flex;
+  justify-content: center;
+  gap: 0.75rem;
+  margin-top: 2rem;
+}
+
+.icon-link {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1px solid var(--border-color);
+  background: var(--bg-card);
+  color: var(--text-muted);
+  transition: color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+
+.icon-link:hover {
+  color: var(--primary);
+  border-color: var(--primary);
+  transform: translateY(-2px);
+}
+
+.icon-link svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Titres de section */
+.section-intro {
+  text-align: center;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: -2rem auto 2.5rem auto;
+}
+
+/* Pastilles de technologies (projets) */
+.tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.tags li {
+  font-size: 0.78rem;
+  font-weight: 600;
+  padding: 0.2rem 0.6rem;
+  border-radius: 999px;
+  background: var(--chip-bg);
+  color: var(--chip-text);
+}
+
+.card-label {
+  display: inline-block;
+  width: fit-content;
+  margin-bottom: 0.5rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+  color: var(--primary);
+}
+
+/* Projet phare : carte large sur grand écran */
+@media (min-width: 900px) {
+  .project-card.featured {
+    grid-column: 1 / -1;
+    flex-direction: row;
+  }
+
+  .project-card.featured .card-image {
+    flex: 0 0 55%;
+    height: auto;
+    min-height: 300px;
+    border-bottom: none;
+    border-right: 1px solid var(--border-color);
+  }
+
+  .project-card.featured .card-content {
+    padding: 2rem;
+    justify-content: center;
+  }
+
+  .project-card.featured h3 {
+    font-size: 1.6rem;
+  }
+}
+
+/* Pastilles de compétences */
+.skill-category .chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.skill-category .chips li {
+  margin: 0;
+  padding: 0.35rem 0.8rem;
+  border-radius: 999px;
+  border: 1px solid var(--border-color);
+  background: var(--bg-alt);
+  font-size: 0.9rem;
+  font-weight: 500;
+}
+
+.skill-category .chips li::before {
+  content: none;
+}
+
+/* Parcours */
+.parcours-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.timeline {
+  list-style: none;
+  position: relative;
+  padding-left: 1.75rem;
+  border-left: 2px solid var(--border-color);
+  margin-left: 0.5rem;
+}
+
+.timeline-item {
+  position: relative;
+  padding-bottom: 2rem;
+}
+
+.timeline-item:last-child {
+  padding-bottom: 0;
+}
+
+.timeline-item::before {
+  content: '';
+  position: absolute;
+  left: calc(-1.75rem - 8px);
+  top: 0.35rem;
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: var(--bg-main);
+  border: 3px solid var(--primary);
+}
+
+.timeline-date {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--primary);
+  margin-bottom: 0.25rem;
+}
+
+.timeline-item h3 {
+  font-size: 1.2rem;
+  color: var(--text-main);
+}
+
+.timeline-place {
+  font-weight: 600;
+  color: var(--text-muted);
+  margin-bottom: 0.5rem;
+}
+
+.timeline-item p:last-child {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+
+.parcours-aside {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.aside-card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  padding: 1.5rem;
+  box-shadow: var(--card-shadow);
+}
+
+.aside-card h3 {
+  font-size: 1rem;
+  color: var(--primary);
+  margin-bottom: 0.75rem;
+}
+
+.aside-card p {
+  color: var(--text-muted);
+  font-size: 0.92rem;
+}
+
+.aside-card .aside-strong {
+  color: var(--text-main);
+  font-weight: 600;
+  margin-bottom: 0.35rem;
+}
+
+.lang-list li {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding: 0.45rem 0;
+  border-bottom: 1px solid var(--border-color);
+  font-weight: 600;
+  color: var(--text-main);
+}
+
+.lang-list li:last-child {
+  border-bottom: none;
+}
+
+.lang-level {
+  font-weight: 400;
+  color: var(--text-muted);
+}
+
+/* Pied de page */
+.social-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.social-links svg {
+  width: 20px;
+  height: 20px;
+}
+
+/* Bouton de retour en haut */
+.back-to-top {
+  position: fixed;
+  right: 1.5rem;
+  bottom: 1.5rem;
+  z-index: 90;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--primary);
+  color: #ffffff;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.2);
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(10px);
+  transition: opacity 0.25s ease, transform 0.25s ease, visibility 0.25s;
+}
+
+[data-theme="dark"] .back-to-top {
+  color: #0f172a;
+}
+
+.back-to-top.visible {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+
+.back-to-top svg {
+  width: 22px;
+  height: 22px;
+}
+
+@media (max-width: 900px) {
+  .parcours-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .logo-text {
+    font-size: 1.05rem;
+  }
+
+  .hero-role {
+    font-size: 1.15rem;
+  }
+
+  .section-intro {
+    margin-top: -1rem;
+  }
+
+  .nav-links a.active::after {
+    display: none;
+  }
+
+  .back-to-top {
+    right: 1rem;
+    bottom: 1rem;
   }
 }
